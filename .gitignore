@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and processed data
+dataset/original/*
+dataset/sample/*
+data/
+processed/
+*.parquet
+
+# Credentials
+.env
+*.pem
+*.key
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE
+.vscode/
+.idea/
